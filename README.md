@@ -6,7 +6,7 @@ Twenty game-production roles, UE5/Unity instructions and scoped context planning
 
 ## Download / Скачать
 
-[**Complete pack ZIP**](af-game-studio.zip) · 58 source files · [SHA-256](SHA256SUMS)
+[**Complete pack ZIP**](af-game-studio.zip) · 59 source files · [SHA-256](SHA256SUMS)
 
 Give the repository URL to ChatGPT, Codex or Claude, and ask it to open
 [AI-START.md](AI-START.md). The archive contains the full folder structure,
@@ -25,4 +25,4 @@ documentation, skills, configuration examples and tests where applicable.
 This is a portable toolkit, not automatic model training or a promise to launch
 unlimited agents. Running third-party software, publishing, sending messages,
 using paid models or changing an existing environment requires authorization.
-No licensed third-party binaries, proprietary assets, account settings, client files or secrets are included. A separate license has not yet been selected.
+No licensed third-party binaries, proprietary assets, account settings, client files or secrets are included. Original materials are licensed under the [MIT License](LICENSE). Referenced third-party materials remain subject to their own terms.
