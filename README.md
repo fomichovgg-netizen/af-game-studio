@@ -16,7 +16,9 @@ documentation, skills, configuration examples and tests where applicable.
 скачает архив при наличии доступа к файлам, проверит его и подготовит
 установку совместимых навыков. Возможности конкретного клиента могут отличаться.
 
-## Portable skills inside the archive
+To load all seven complementary packs, follow `docs/context-catalog.md` in the extracted ZIP. The complete pack preserves the skill's links to its production guides; copying only SKILL.md or its folder will break them.
+
+## Skill entrypoint inside the archive
 
 - `skills/af-game-studio/SKILL.md`
 
